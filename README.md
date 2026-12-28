@@ -4,8 +4,6 @@
 
 ## 프로젝트 소개
 
-## 프로젝트 소개
-
 > 매달 돌아오는 디지털 월세, 이제 Dorbi가 먼저 알아요
 
 **Dorbi**는 흩어진 구독을 모으고, 점검하고, 통합하는 **구독 집사** 웹 서비스입니다.
@@ -39,7 +37,7 @@ Dorbi는 내 구독을 한곳에 모아 보여주고, 계속 쓸 만한 구독�
 
 | 구분 | 사용 기술 |
 |---|---|
-| 환경 | Node.js 22 LTS 이상, pnpm |
+| 환경 | Node.js 22.13 이상, pnpm |
 | 프레임워크 | React + Vite |
 | 언어 | TypeScript |
 | 라우팅 | TanStack Router |
@@ -52,7 +50,7 @@ Dorbi는 내 구독을 한곳에 모아 보여주고, 계속 쓸 만한 구독�
 
 ## 시작하기
 
-Node.js 22.12 이상과 pnpm이 필요합니다.
+Node.js 22.13 이상과 pnpm이 필요합니다.
 
 ```bash
 git clone https://github.com/dorbi-umc/Dorbi-Frontend.git
@@ -82,4 +80,3 @@ src
 - 브랜치: `main`(최종) ← `develop`(통합) ← `feature/#이슈번호-작업명`
 - 커밋: `[타입]#이슈번호 내용` (예: `[Feat]#12 로그인 화면 구현`)
 - `main`, `develop`에는 직접 push하지 않고 PR로 합칩니다. PR은 `develop`을 대상으로 올립니다.
-- 자세한 컨벤션: (Notion 링크 추가 예정)
