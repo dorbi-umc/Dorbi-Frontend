@@ -23,30 +23,29 @@ Dorbi는 내 구독을 한곳에 모아 보여주고, 계속 쓸 만한 구독�
 
 > UMC 11기 팀 프로젝트로 개발 중입니다.
 
-
 ## 팀
 
-| 역할 | 이름 |
-|---|---|
-| 프론트엔드 (메인) | 천진하 |
-| 프론트엔드 (보조) | 루나, 리아 |
-| 백엔드 | 빈구, 맥스, 아구몬 |
-| 기획·UI/UX | PM, 영지 |
+| 역할              | 이름               |
+| ----------------- | ------------------ |
+| 프론트엔드 (메인) | 천진하             |
+| 프론트엔드 (보조) | 루나, 리아         |
+| 백엔드            | 빈구, 맥스, 아구몬 |
+| 기획·UI/UX        | PM, 영지           |
 
 ## 기술 스택
 
-| 구분 | 사용 기술 |
-|---|---|
-| 환경 | Node.js 22.13 이상, pnpm |
-| 프레임워크 | React + Vite |
-| 언어 | TypeScript |
-| 라우팅 | TanStack Router |
-| 스타일 | Tailwind CSS |
-| 전역 상태 | Zustand |
-| 서버 데이터 | TanStack Query |
-| API 요청 | ky |
-| 코드 규칙 | ESLint + Prettier |
-| 배포 | Vercel |
+| 구분        | 사용 기술                |
+| ----------- | ------------------------ |
+| 환경        | Node.js 22.13 이상, pnpm |
+| 프레임워크  | React + Vite             |
+| 언어        | TypeScript               |
+| 라우팅      | TanStack Router          |
+| 스타일      | Tailwind CSS             |
+| 전역 상태   | Zustand                  |
+| 서버 데이터 | TanStack Query           |
+| API 요청    | ky                       |
+| 코드 규칙   | ESLint + Prettier        |
+| 배포        | Vercel                   |
 
 ## 시작하기
 
